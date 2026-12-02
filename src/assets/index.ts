@@ -2,9 +2,9 @@ import d1 from "./desc/d1.jpeg";
 import d2 from "./desc/d2.jpeg";
 import descBg from "./desc/descBg.jpeg";
 import bghero from "./himalayapulse2.svg";
-import p1 from "./products/p1.png";
+import healifera from "./products/healifera.jpg";
 import p2 from "./products/p2.png";
-import p1_part2 from "./products/p1_part2.png";
+import segavira from "./products/segavira.jpg";
 import r2 from "./reports/r2.png";
 import r1 from "./reports/r1.jpeg";
 import leaf1 from "./leaf1.png";
@@ -29,7 +29,6 @@ import abBg3 from "./aboutusBg/bg3.avif";
 export {
   d1,
   d2,
-  p1_part2,
   descBg,
   bghero,
   gallery1,
@@ -39,8 +38,9 @@ export {
   gallery5,
   gallery6,
   gallery7,
-  p1,
+  healifera,
   p2,
+  segavira,
   r2,
   r1,
   leaf1,

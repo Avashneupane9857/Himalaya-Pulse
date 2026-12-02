@@ -9,8 +9,7 @@ import { useNavigate } from "react-router-dom";
 
 const Footer = () => {
   const navigate = useNavigate();
-  const handleWhatsAppClick = () => {
-    const receiverNumber = "+9779706754903";
+  const handleWhatsAppClick = (receiverNumber: string) => {
     if (receiverNumber) {
       const whatsappURL = `https://wa.me/${receiverNumber}`;
       window.open(whatsappURL, "_blank");
@@ -27,7 +26,7 @@ const Footer = () => {
     <motion.div
       variants={textVariant(0.2)}
       id="footer"
-      className="bg-black w-full h-[30vh] sm:h-[30vh] flex flex-col justify-between"
+      className="bg-black w-full h-[max(30vh,280px)] flex flex-col justify-between"
     >
       <div className="w-full h-[90%] flex items-center justify-around">
         <div className="w-[50%] sm:w-[50%] mt-20 ml-10 h-[80%] flex flex-col items-center gap-4">
@@ -57,11 +56,18 @@ const Footer = () => {
             </p>
           </div>
           <div
-            onClick={handleWhatsAppClick}
+            onClick={() => handleWhatsAppClick("+9779706754903")}
             className=" cursor-pointer flex gap-5"
           >
             <MdMobileScreenShare className="text-3xl bg-white text-black rounded-lg p-1" />
             <p className="w-[70%]">+9779706754903</p>
+          </div>
+          <div
+            onClick={() => handleWhatsAppClick("+9779803074490")}
+            className=" cursor-pointer flex gap-5"
+          >
+            <MdMobileScreenShare className="text-3xl bg-white text-black rounded-lg p-1" />
+            <p className="w-[70%]">+9779803074490</p>
           </div>
           <div
             onClick={handleMailButtonClick}
