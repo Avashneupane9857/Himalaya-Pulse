@@ -116,7 +116,7 @@ const Navbar = ({ isHome }: { isHome: boolean }) => {
                     )}
                   </div>
                   {link.title === "Products" && showProducts && (
-                    <div className="w-full pb-3 h-[70px] flex flex-col">
+                    <div className="w-full pb-3 h-auto flex flex-col">
                       <p
                         className="p-2"
                         onClick={() => {
@@ -135,6 +135,15 @@ const Navbar = ({ isHome }: { isHome: boolean }) => {
                       >
                         Shilajit
                       </p>
+                      <p
+                        className="p-2"
+                        onClick={() => {
+                          navigate(`/products?i=2`);
+                          setToggle(false);
+                        }}
+                      >
+                        Segavira
+                      </p>
                     </div>
                   )}
                 </li>
@@ -151,7 +160,7 @@ const Navbar = ({ isHome }: { isHome: boolean }) => {
           onMouseOver={() => handleMouseOverDropdown1()}
         >
           <ul className="w-full">
-            {["Healifera", "Shilajit"].map((p, index) => (
+            {["Healifera", "Shilajit", "Segavira"].map((p, index) => (
               <li
                 key={index}
                 className="hover:bg-[#80b38930] px-2 py-1 rounded-sm text-[14px] cursor-pointer"

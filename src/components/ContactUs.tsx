@@ -94,8 +94,7 @@ const ContactUs = () => {
     return isValid;
   };
 
-  const handleWhatsAppClick = () => {
-    const receiverNumber = "+9779706754903";
+  const handleWhatsAppClick = (receiverNumber: string) => {
     if (receiverNumber) {
       const whatsappURL = `https://wa.me/${receiverNumber}`;
       window.open(whatsappURL, "_blank");
@@ -207,11 +206,18 @@ ${form.message}
               </p>
             </div>
             <div
-              onClick={handleWhatsAppClick}
+              onClick={() => handleWhatsAppClick("+9779706754903")}
               className="cursor-pointer flex gap-5"
             >
               <MdMobileScreenShare className=" text-3xl text-white rounded-lg p-1" />
               <p className="w-[70%]">+9779706754903</p>
+            </div>
+            <div
+              onClick={() => handleWhatsAppClick("+9779803074490")}
+              className="cursor-pointer flex gap-5"
+            >
+              <MdMobileScreenShare className=" text-3xl text-white rounded-lg p-1" />
+              <p className="w-[70%]">+9779803074490</p>
             </div>
             <div
               onClick={handleMailButtonClick}
